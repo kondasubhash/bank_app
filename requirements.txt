@@ -1,0 +1,7 @@
+qrcode
+streamlit
+uuid
+gtts
+pillow
+pandas
+supabase
